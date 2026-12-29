@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/alphateamhackers/react-commons.git"
+    "url": "git+https://github.com/alphateamhackers/er-lib-react.git"
   },
   "publishConfig": {
     "access": "public"
@@ -34,7 +34,7 @@
   "author": "Alphateam Hackers GmbH",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/alphateamhackers/react-commons/issues"
+    "url": "https://github.com/alphateamhackers/er-lib-react/issues"
   },
-  "homepage": "https://github.com/alphateamhackers/react-commons#readme"
+  "homepage": "https://github.com/alphateamhackers/er-lib-react#readme"
 }
